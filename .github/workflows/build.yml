@@ -48,7 +48,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: import-miner-voyager
-      - run: unzip -q import-miner-voyager.zip
+      # Windows runners have no unzip; Python's zipfile would drop the executable bit elsewhere.
+      - run: ${{ runner.os == 'Windows' && 'python -m zipfile -e import-miner-voyager.zip .' || 'unzip -q import-miner-voyager.zip' }}
       - run: python tests/run.py import-miner/bin/${{ matrix.binary }}
       - name: Run the instrument's own command
         if: runner.os != 'Windows'
