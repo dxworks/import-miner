@@ -1,0 +1,7 @@
+project,path,problem,detail
+problems,Broken.java,syntax_errors,"1, first at line 2"
+problems,video.ts,binary,not a text file
+skips,go/vendor,skipped_folder,
+skips,lib/target,skipped_folder,
+skips,web/dist,skipped_folder,
+skips,web/node_modules,skipped_folder,

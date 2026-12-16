@@ -1,0 +1,10 @@
+import { Component, type Input } from '@angular/core';
+import type { Config } from './config';
+import { type OnlyA, type OnlyB } from './types';
+import fs = require('fs');
+import Alias = Some.Namespace;
+export type { Shape } from './shape';
+let lazy: typeof import('./lazy');
+type T = import('./typed').Thing;
+const load = () => import('./lazy');
+const cast = <string>value;

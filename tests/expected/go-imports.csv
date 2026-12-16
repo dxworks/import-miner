@@ -1,0 +1,7 @@
+file,language,import,kind,names,line
+main.go,go,fmt,normal,,3
+main.go,go,net/http,normal,,5
+main.go,go,github.com/lib/pq,normal,,6
+main.go,go,github.com/onsi/gomega,wildcard,*,7
+main.go,go,gopkg.in/yaml.v3,normal,,8
+main.go,go,C,normal,,11

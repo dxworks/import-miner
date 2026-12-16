@@ -1,0 +1,60 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # All five binaries come from one machine; each is then tested on its own system below.
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mlugg/setup-zig@v2
+        with:
+          version: 0.17.1
+      - run: make dist -j4
+      - run: scripts/package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: import-miner-voyager
+          path: build/import-miner-voyager.zip
+
+  test:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-latest, binary: import-miner-darwin-arm64 }
+          - { os: macos-15-intel, binary: import-miner-darwin-amd64 }
+          - { os: ubuntu-latest, binary: import-miner-linux-amd64 }
+          - { os: ubuntu-24.04-arm, binary: import-miner-linux-arm64 }
+          - { os: windows-latest, binary: import-miner-windows-amd64.exe }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: import-miner-voyager
+      - run: unzip -q import-miner-voyager.zip
+      - run: python tests/run.py import-miner/bin/${{ matrix.binary }}
+      - name: Run the instrument's own command
+        if: runner.os != 'Windows'
+        run: bash import-miner/bin/import-miner.sh tests/fixtures out
+      - name: Run the instrument's own command (Windows)
+        if: runner.os == 'Windows'
+        shell: cmd
+        working-directory: import-miner
+        run: bin\import-miner-windows-amd64.exe "%GITHUB_WORKSPACE%\tests\fixtures" "%GITHUB_WORKSPACE%\import-miner/results"

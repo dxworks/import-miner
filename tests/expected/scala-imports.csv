@@ -1,0 +1,16 @@
+file,language,import,kind,names,line
+Main.scala,scala,java.util.List,normal,,3
+Main.scala,scala,java.util.Map,normal,,4
+Main.scala,scala,java.util.Set,normal,,4
+Main.scala,scala,java.util,wildcard,*,4
+Main.scala,scala,scala.collection.mutable,wildcard,*,5
+Main.scala,scala,scala.util.Try,normal,,5
+Main.scala,scala,cats.syntax.all,wildcard,*,6
+Main.scala,scala,org.acme.First,normal,,8
+Main.scala,scala,org.acme.Second,normal,,9
+Main.scala,scala,cats,wildcard,*,11
+Main.scala,scala,org.acme.Old,normal,,12
+Main.scala,scala,org.acme.Nested,normal,,16
+Main.scala,scala,org.acme.inner.Deep,normal,,17
+Main.scala,scala,org.acme.Shared,re-export,,20
+build.sbt,scala,sbt.Keys,wildcard,*,1

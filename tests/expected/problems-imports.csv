@@ -1,0 +1,5 @@
+file,language,import,kind,names,line
+Broken.java,java,a.Before,normal,,1
+Latin1.java,java,café.Latin1,normal,,1
+Utf16.cs,csharp,System.Text,normal,,2
+"a, b/ș c.py",python,x,normal,,1

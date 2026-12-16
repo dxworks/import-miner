@@ -1,0 +1,8 @@
+file,language,import,kind,names,line
+main.c,c,stdio.h,system,,1
+main.c,c,util/list.h,relative,,2
+main.c,c,sys/types.h,system,,3
+main.c,c,only_x.h,relative,,5
+main.c,c,limits.h,system,,7
+main.c,c,generated.inc,relative,,11
+main.h,c,stddef.h,system,,3

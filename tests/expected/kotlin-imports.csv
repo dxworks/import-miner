@@ -1,0 +1,7 @@
+file,language,import,kind,names,line
+Main.kt,kotlin,java.util.UUID,normal,,4
+Main.kt,kotlin,kotlin.collections,wildcard,*,5
+Main.kt,kotlin,org.acme.Long,normal,,6
+Main.kt,kotlin,org.acme.in.Keyword,normal,,7
+Main.kt,kotlin,org.acme.extension,normal,,8
+build.gradle.kts,kotlin,org.gradle.api.Plugin,normal,,1

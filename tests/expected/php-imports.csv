@@ -1,0 +1,15 @@
+file,language,import,kind,names,line
+main.php,php,Monolog\Logger,normal,,4
+main.php,php,Psr\Log\LoggerInterface,normal,,5
+main.php,php,Exception,normal,,5
+main.php,php,Symfony\Component\Console\Command,normal,,6
+main.php,php,Symfony\Component\Finder\Finder,normal,,6
+main.php,php,Symfony\Component\Str\u,static,,6
+main.php,php,GuzzleHttp\json_encode,static,,7
+main.php,php,App\LIMIT,static,,8
+main.php,php,./vendor/autoload.php,relative,,11
+main.php,php,header.php,relative,,12
+page.phtml,php,App\View,normal,,2
+page.phtml,php,footer.php,relative,,4
+tail.php,php,A\B,normal,,2
+tail.php,php,x.php,relative,,5

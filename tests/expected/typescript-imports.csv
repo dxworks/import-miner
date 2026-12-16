@@ -1,0 +1,11 @@
+file,language,import,kind,names,line
+main.ts,typescript,@angular/core,normal,Component;Input,1
+main.ts,typescript,./config,type,Config,2
+main.ts,typescript,./types,type,OnlyA;OnlyB,3
+main.ts,typescript,fs,normal,,4
+main.ts,typescript,./shape,re-export,Shape,6
+main.ts,typescript,./lazy,type,,7
+main.ts,typescript,./typed,type,,8
+main.ts,typescript,./lazy,dynamic,,9
+module.mts,typescript,a,normal,default,1
+view.tsx,typescript,react,normal,memo,1

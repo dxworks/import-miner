@@ -1,0 +1,4 @@
+file,language,import,kind,names,line
+App.vue,typescript,vue,type,PropType,3
+App.vue,typescript,vue,normal,ref,6
+Card.svelte,javascript,svelte,normal,onMount,2

@@ -1,0 +1,9 @@
+file,language,import,kind,names,line
+Rakefile,ruby,rake/testtask,normal,,1
+main.rb,ruby,json,normal,,1
+main.rb,ruby,net/http,normal,,2
+main.rb,ruby,lib/helper,relative,,3
+main.rb,ruby,tasks/all.rake,normal,,4
+main.rb,ruby,acme/parser,dynamic,,5
+main.rb,ruby,kernel_way,normal,,7
+main.rb,ruby,optional,normal,,11

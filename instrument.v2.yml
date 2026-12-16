@@ -1,0 +1,24 @@
+name: import-miner
+id: import-miner
+
+actions:
+  # Runs once per mission: ${repo} is the target folder holding all repositories, one CSV per repository.
+  start:
+    commands:
+      mine-imports:
+        id: mine-imports
+        dir: ${instrumentPath}
+        command:
+          windows: bin\import-miner-windows-amd64.exe "${repo}" "${instrumentPath}/results"
+          unix: bash bin/import-miner.sh "${repo}" "${instrumentPath}/results"
+
+  clean:
+    with:
+      locations:
+        - source: ${instrumentDir}/results
+
+  pack:
+    with:
+      locations:
+        - source: ${instrumentDir}/results
+          destination: /results

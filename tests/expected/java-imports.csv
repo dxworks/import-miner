@@ -1,0 +1,6 @@
+file,language,import,kind,names,line
+Main.java,java,java.util.List,normal,,3
+Main.java,java,org.junit.Assert.assertEquals,static,,4
+Main.java,java,org.junit.Assert,static,*,5
+Main.java,java,java.io,wildcard,*,6
+Main.java,java,com.acme.Spaced,normal,,7

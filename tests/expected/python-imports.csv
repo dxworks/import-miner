@@ -1,0 +1,14 @@
+file,language,import,kind,names,line
+main.py,python,__future__,normal,annotations,4
+main.py,python,os,normal,,5
+main.py,python,numpy,normal,,5
+main.py,python,xml.etree.ElementTree,normal,,6
+main.py,python,django.db,normal,models;connection,7
+main.py,python,.,normal,sibling,8
+main.py,python,..pkg.mod,normal,one;two,9
+main.py,python,helpers,wildcard,*,13
+main.py,python,requests,normal,,17
+main.py,python,importlib,normal,,18
+main.py,python,plugins.csv,dynamic,,19
+main.py,python,plugins.xml,dynamic,,21
+types.pyi,python,typing,normal,Any,1

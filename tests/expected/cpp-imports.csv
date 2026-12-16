@@ -1,0 +1,6 @@
+file,language,import,kind,names,line
+main.cpp,cpp,vector,system,,1
+main.cpp,cpp,acme/widget.hpp,relative,,2
+main.cpp,cpp,std,normal,,3
+main.cpp,cpp,string,system,,4
+main.cpp,cpp,inner.inl,relative,,6

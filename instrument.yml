@@ -1,0 +1,11 @@
+name: import-miner
+run: once
+
+results:
+  - dir: ${instrument}/results
+
+# run is "once", so ${repo} is the target folder holding all repositories: one CSV per repository.
+commands:
+  - name: Mine Imports
+    win: bin\import-miner-windows-amd64.exe "${repo}" "${instrument}/results"
+    unix: bash bin/import-miner.sh "${repo}" "${instrument}/results"

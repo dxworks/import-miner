@@ -1,0 +1,9 @@
+file,language,import,kind,names,line
+Main.cs,csharp,System.Linq,normal,,1
+Main.cs,csharp,System,normal,,2
+Main.cs,csharp,System.Math,static,*,3
+Main.cs,csharp,Newtonsoft.Json.JsonConvert,normal,,4
+Main.cs,csharp,System.Collections.Generic.Dictionary,normal,,5
+Main.cs,csharp,Acme.Tools,normal,,7
+Main.cs,csharp,Acme.OnlyNet8,normal,,9
+Main.cs,csharp,Acme.Inner,normal,,15

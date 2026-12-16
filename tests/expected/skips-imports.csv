@@ -1,0 +1,3 @@
+file,language,import,kind,names,line
+lib/src/target/A.java,java,left.Right,normal,,1
+vendor/A.java,java,left.Right,normal,,1

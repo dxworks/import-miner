@@ -1,0 +1,11 @@
+file,language,import,kind,names,line
+main.rs,rust,serde,normal,,1
+main.rs,rust,std::fs,normal,,2
+main.rs,rust,std::io,normal,,2
+main.rs,rust,std::io::Read,normal,,2
+main.rs,rust,std::path,wildcard,*,2
+main.rs,rust,anyhow::Result,re-export,,3
+main.rs,rust,crate::inner::Thing,normal,,4
+main.rs,rust,rand::Rng,normal,,8
+main.rs,rust,std::ffi::OsStr,normal,,13
+main.rs,rust,std::io::Write,normal,,17

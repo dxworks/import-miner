@@ -1,0 +1,17 @@
+file,language,import,kind,names,line
+common.cjs,javascript,b,normal,,1
+main.js,javascript,react,normal,default;useState;useEffect,1
+main.js,javascript,path,wildcard,*,2
+main.js,javascript,./side-effect.css,normal,,3
+main.js,javascript,empty,normal,,4
+main.js,javascript,./re-export,re-export,a;default,5
+main.js,javascript,./all,re-export,*,6
+main.js,javascript,./named-all,re-export,*,7
+main.js,javascript,fs,normal,,8
+main.js,javascript,path,normal,join;resolve;sep,9
+main.js,javascript,fs,normal,promises,10
+main.js,javascript,eslint,dynamic,,11
+main.js,javascript,./lazy,dynamic,,18
+module.mjs,javascript,a,normal,default,1
+view.jsx,javascript,./image.png,normal,,1
+view.jsx,javascript,./prop,normal,default,1
