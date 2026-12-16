@@ -5,6 +5,12 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      version:
+        description: Version written into the zip (e.g. 1.0.0)
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -19,7 +25,9 @@ jobs:
         with:
           version: 0.17.1
       - run: make dist -j4
-      - run: scripts/package.sh
+      - run: scripts/package.sh "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
       - uses: actions/upload-artifact@v4
         with:
           name: import-miner-voyager

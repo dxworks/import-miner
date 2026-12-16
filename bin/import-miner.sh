@@ -9,6 +9,8 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
   os=darwin
   # A shell running under Rosetta reports x86_64 on an Apple Silicon Mac.
   if [[ "$(sysctl -n hw.optional.arm64 2>/dev/null || true)" == "1" ]]; then arch=arm64; fi
+  # The macos-x64 package has only the Intel binary; Rosetta runs it on Apple Silicon.
+  if [[ ! -f "$here/import-miner-darwin-$arch" ]]; then arch=amd64; fi
 fi
 bin="$here/import-miner-$os-$arch"
 [[ -f "$bin" ]] || { echo "import-miner: $bin is missing" >&2; exit 1; }

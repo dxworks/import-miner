@@ -88,7 +88,7 @@ Symbolic links are not followed, except for the project folders themselves.
     make          # build/native/import-miner; needs a C compiler
     make test     # fixtures in tests/fixtures against tests/expected; needs Python 3
     make dist     # binaries for macOS, Linux (static) and Windows; needs zig
-    scripts/package.sh 1.0.0    # build/import-miner-voyager.zip
+    scripts/package.sh 0.0.1    # build/import-miner-voyager.zip
 
 `tests/compare.py` counts the imports of real repositories in a second, independent way and lists every difference.
 
